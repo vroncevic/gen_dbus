@@ -205,7 +205,7 @@ More documentation and info at
 📄 Copyright and licence
 -------------------------
 
-Copyright (C) 2021 - 2026 by `vroncevic.github.io/gen_dbus <https://vroncevic.github.io/gen_dbus>`_
+Copyright (C) 2021 - 2027 by `vroncevic.github.io/gen_dbus <https://vroncevic.github.io/gen_dbus>`_
 
 **gen_dbus** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,
