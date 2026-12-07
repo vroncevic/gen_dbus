@@ -1,4 +1,4 @@
-# Copyright 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+# Copyright 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -37,14 +37,13 @@ RUN DEBIAN_FRONTEND=noninteractive \
 
 RUN wget https://bootstrap.pypa.io/get-pip.py
 RUN python3 get-pip.py --break-system-packages
-RUN python3 -m pip install --break-system-packages --upgrade setuptools pip build
+RUN python3 -m pip install --break-system-packages --upgrade pip setuptools packaging build
 RUN rm -f get-pip.py
 COPY requirements.txt /
 RUN mkdir /gen_dbus/
 COPY gen_dbus /gen_dbus/
 COPY pyproject.toml /
 COPY MANIFEST.in /
-COPY setup.py /
 COPY README.md /
 COPY LICENSE /
 RUN mkdir /tests/
@@ -54,4 +53,4 @@ RUN rm -f requirements.txt
 RUN python3 -m build --no-isolation --wheel
 RUN pip3 install --break-system-packages /dist/gen_dbus-*-py3-none-any.whl
 RUN rm -rf /gen_dbus/ /dist/ /tests/
-RUN rm -f setup.py README.md pyproject.toml MANIFEST.in LICENSE
+RUN rm -f README.md pyproject.toml MANIFEST.in LICENSE

@@ -4,7 +4,7 @@
 Module
     validator.py
 Copyright
-    Copyright (C) 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_dbus is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -22,7 +22,8 @@ Info
 from __future__ import annotations
 
 from ats_utilities.base.setup.bundle import BaseBundle
-from ats_utilities.exceptions import ATSTypeError, ATSValueError
+from ats_utilities.exceptions.ats_type_error import ATSTypeError
+from ats_utilities.exceptions.ats_value_error import ATSValueError
 from ats_utilities.validation.check_type import istype
 from ats_utilities.validation.check_value import not_none
 
@@ -32,10 +33,10 @@ from gen_dbus.infrastructure.cli.icli import ICLI
 from gen_dbus.setup.bundle import GenDBusBundle
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = 'Copyright (C) 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>'
+__copyright__ = 'Copyright (C) 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/gen_dbus/blob/dev/LICENSE'
-__version__ = '1.1.6'
+__version__ = '1.1.7'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'

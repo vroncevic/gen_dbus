@@ -4,7 +4,7 @@
 Module
     subprocessor.py
 Copyright
-    Copyright (C) 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_dbus is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -28,7 +28,7 @@ from os import walk
 from os.path import dirname, realpath, relpath
 from typing import ClassVar
 
-from ats_utilities.exceptions import ATSValueError
+from ats_utilities.exceptions.ats_value_error import ATSValueError
 from ats_utilities.generation.data import GeneratorData
 from ats_utilities.generation.imanager import IGeneratorManager
 from ats_utilities.logger.ilogger import ILogger
@@ -43,10 +43,10 @@ from gen_dbus.core.model.project_type import ProjectType
 from gen_dbus.infrastructure.ischeme_builder import ISchemeBuilder
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = 'Copyright (C) 2021 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>'
+__copyright__ = 'Copyright (C) 2021 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/gen_dbus/blob/dev/LICENSE'
-__version__ = '1.1.6'
+__version__ = '1.1.7'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -119,7 +119,7 @@ class SubProcessor:
 
         self._generator = generator
         self._scheme_builder = scheme_builder
-        self._logger = generator.get_context().logger
+        self._logger = generator.get_bundle().context_bundle.logger
 
     def run(self, *, params: ProjectSetup) -> Mapping[str, object]:
         '''

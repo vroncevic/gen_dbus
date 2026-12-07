@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # @brief   gen_dbus
-# @version 1.1.6
+# @version 1.1.7
 # @date    Sun Nov 15 19:20:00 2026
 # @company None, free software to use 2026
 # @author  Vladimir Roncevic <elektron.ronca@gmail.com>
